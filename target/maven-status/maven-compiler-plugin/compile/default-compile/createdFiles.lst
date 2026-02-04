@@ -1,0 +1,6 @@
+td\emma\guestservice\GuestServiceApplication.class
+td\emma\guestservice\error\NotFoundException.class
+td\emma\guestservice\data\GuestRepository.class
+td\emma\guestservice\data\Guest.class
+td\emma\guestservice\api\GuestController.class
+td\emma\guestservice\error\BadReqeustException.class
